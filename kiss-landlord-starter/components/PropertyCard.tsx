@@ -1,0 +1,4 @@
+import { StatusBadge } from "@/components/StatusBadge";
+export function PropertyCard({ property }: { property: any }) {
+  return <div className="rounded-2xl border border-slate-700 bg-slate-900 p-5"><div className="flex items-start justify-between gap-4"><div><h3 className="text-lg font-semibold text-white">{property.name}</h3><p className="text-sm text-slate-400">{property.address}</p></div><StatusBadge status={property.status} /></div><div className="mt-4 grid gap-2 text-sm text-slate-300 md:grid-cols-2"><div>Type: {property.type}</div><div>Tenancy: {property.tenancyType}</div><div>Authority: {property.localAuthority}</div><div>Contact: {property.mainContact}</div></div><div className="mt-4 rounded-xl bg-slate-800 p-3 text-sm"><div className="text-slate-400">Next action</div><div className="text-white">{property.nextAction}</div></div></div>;
+}
